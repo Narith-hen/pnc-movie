@@ -5,8 +5,11 @@
 </template>
 
 <script setup>
+import { defineProps } from 'vue';
 
-
+const handleClick = () => {
+    alert("Hello world")
+}
 
 </script>
 
